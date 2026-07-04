@@ -1,0 +1,9 @@
+# Compiled binary
+chrome-touchid-protector
+
+# Log files
+*.log
+*.log.*
+
+# macOS system files
+.DS_Store
